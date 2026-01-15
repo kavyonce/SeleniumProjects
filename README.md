@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automation Project - Guru99Bank demo [Selenium | Java | TestNG | POM | Maven | Jenkins]
 
 ### 🌟 Project Title: 
@@ -127,3 +128,7 @@ Shown below is the execution screenshot triggered by the above command : <br>
 
 Step 3: Extent Report open automatically on the default browser after the execution is completed.<br>
 <img width="1260" alt="chrome_S2hWiML0zU" src="https://github.com/itsamul/automation-framework-pom-selenium-java-testng-guru99bank/assets/85364800/255c891a-b1f9-41da-a4f7-554982433861">
+=======
+# SeleniumProjects
+Folder for selenium projects
+>>>>>>> 65f24acd7624cf3b9ea2f9ad1a2494f35b328079
